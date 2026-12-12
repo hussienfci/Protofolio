@@ -53,7 +53,18 @@ const projects = [
     {
         img:"/premium_residency.jpg"  , 
         title:"Premium Residency"  , 
-        url:"https://pr.gov.sa/" 
+        url:"https://pr.gov.sa/pr" 
+    } ,
+    {
+        img:"/MoviePlatfomr.jpeg"  , 
+        title:"Movie platform\n(AI SDD tool)"  , 
+        url:"https://github.com/hussienfci/AZM_FullStack" 
+    } ,
+    
+    {
+        img:"/servicenow.avif"  , 
+        title:"Weather Detection"  , 
+        url:"https://github.com/hussienfci/Weather-Detection" 
     } ,
  ]; 
 function ProjectsSection() {

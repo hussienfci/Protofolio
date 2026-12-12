@@ -27,7 +27,7 @@ function CompetitionsSection() {
                     />
                     <div className="flex flex-col">
                         <p className="font-normal text-base text-black  relative z-10">
-                        Arabic Academy in Abo-ker
+                        Arabic Academy in Abo-Ker
                         </p>
                         </div>
                     </div>
@@ -61,7 +61,7 @@ function CompetitionsSection() {
                     />
                     <div className="flex flex-col">
                         <p className="font-normal text-base text-black  relative z-10">
-                        Arabic Academy in Abo-ker
+                        Arabic Academy in Abo-Ker
                         </p>
                         </div>
                     </div>
@@ -95,7 +95,7 @@ function CompetitionsSection() {
                     />
                     <div className="flex flex-col">
                         <p className="font-normal text-base text-black  relative z-10">
-                        Arabic Academy in Abo-ker
+                        Arabic Academy in Abo-Ker
                         </p>
                         </div>
                     </div>
@@ -129,7 +129,7 @@ function CompetitionsSection() {
                     />
                     <div className="flex flex-col">
                         <p className="font-normal text-base text-black  relative z-10">
-                        Arabic Academy in Abo-ker
+                        Arabic Academy in Abo-Ker
                         </p>
                         </div>
                     </div>

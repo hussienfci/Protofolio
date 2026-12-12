@@ -30,9 +30,11 @@ function TextRevealCardPreview() {
           Sometimes, you just need to see it.
         </TextRevealCardTitle>
         <TextRevealCardDescription>
-                <span className="ml-10">Fresh</span> graduated that have very good experience in coding , go through Data science field after studying
-            fundamentals of software engineering like (OOP, Data Structures, Algorithms..) and currently working on him-self
-            to be a Full-Stack Engineer, hoping to be deployed as employee in a company.
+                <span className="ml-10">ٍStrong Junior</span> Software Engineer passionate about building intelligent, scalable, and user-focused software.
+                      I work across ServiceNow engineering (CAD-certified, scoped apps, integrations, workflow automation).
+                      Most recently, I focused on full-stack development (Node.js, .NET, Angular, modern frontend frameworks), building MoviePlatform: an ASP.NET Core (.NET 10) Web API with EF Core, SQL Server, and JWT role-based auth, plus an Angular frontend. I built it with Claude as my AI pair programmer, using a spec-driven workflow with squad-kit. Each feature started as a story and an implementation plan before any code was written, and I verified it with xUnit tests and Postman, and data science with Python
+                      <br/>
+                      I enjoy solving complex problems and turning ideas into impactful digital experiences.
         
         </TextRevealCardDescription>
       
